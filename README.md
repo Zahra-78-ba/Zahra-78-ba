@@ -1,14 +1,12 @@
 <h1 align="center">Hi, I'm Zahra Batool 👋</h1>
 
 <p align="center">
-Computer Science Student • Machine Learning Enthusiast • AI Learner
+Artificial Intelligence Student • Machine Learning Enthusiast • AI Learner
 </p>
 
 <p align="center">
 Passionate about developing intelligent applications using Machine Learning, Python, and modern web technologies.
 </p>
-
----
 
 ## 👩‍💻 About Me
 
@@ -18,17 +16,6 @@ Passionate about developing intelligent applications using Machine Learning, Pyt
 - 💡 I enjoy building practical projects using Python and web technologies.
 - 📍 Pakistan
 
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,,html,css,Machine Learning,vscode," />
-
-</p>
-
----
 
 ## 🚀 Featured Projects
 
